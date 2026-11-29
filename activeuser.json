@@ -957,5 +957,12 @@
         "password": "Niloy890",
         "expirydate": "27-12-2026",
         "Allowoffline": false
+    },
+    {
+        "device_id": "d370b9592aed5a4b",
+        "username": "Rana678",
+        "password": "Rana678",
+        "expirydate": "28-12-2026",
+        "Allowoffline": false
     }
 ]
