@@ -920,7 +920,7 @@
         "device_id": "e42fca4796cc8a51",
         "username": "Belal980",
         "password": "Belal980",
-        "expirydate": "07-01-2026",
+        "expirydate": "07-01-2027",
         "Allowoffline": false
     },
     {
@@ -970,6 +970,13 @@
         "username": "Evan789",
         "password": "Evan789",
         "expirydate": "03-06-2027",
+        "Allowoffline": false
+    },
+    {
+        "device_id": "1a614d6ddcff0ef9",
+        "username": "Arman780",
+        "password": "Arman780",
+        "expirydate": "08-01-2027",
         "Allowoffline": false
     }
 ]
