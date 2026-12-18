@@ -992,5 +992,12 @@
         "password": "Nafi891",
         "expirydate": "17-06-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "ec36c83b925e4a96",
+        "username": "Sakirul853",
+        "password": "Sakirul853",
+        "expirydate": "17-01-2027",
+        "Allowoffline": false
     }
 ]
